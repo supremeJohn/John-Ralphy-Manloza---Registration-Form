@@ -1,0 +1,62 @@
+
+body {
+    font-family: Arial;
+    background-color: #171717;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    color: #d4af67;
+    margin-top: 30px;
+}
+
+form {
+    background-color: #242424;
+    width: 400px;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #806b43;
+}
+
+label {
+    color: #e0d5bd;
+}
+
+input, select, textarea {
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 95%;
+    padding: 7px;
+    background-color: #333333;
+    color: white;
+    border: 1px solid #665638;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #d4af67;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 8px 18px;
+    background-color: #b49355;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #e0c17c;
+}

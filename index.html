@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>REGISTRATION FORM</h1>
+
+<form onsubmit="alert('Registration successfully submitted!');">
+
+    <label>First Name:</label>
+    <br>
+    <input type="text" name="firstname" required>
+    <br>
+
+    <label>Last Name:</label>
+    <br>
+    <input type="text" name="lastname" required>
+    <br>
+
+    <label>Username (5 to 12 characters):</label>
+    <br>
+    <input type="text" name="username" minlength="5" maxlength="12" required>
+    <br>
+
+    <label>Password (8 to 16 characters):</label>
+    <br>
+    <input type="password" name="password" minlength="8" maxlength="16" required>
+    <br>
+
+    <label>Confirm Password:</label>
+    <br>
+    <input type="password" name="confirm_password" minlength="8" maxlength="16" required>
+    <br>
+
+    <label>Email:</label>
+    <br>
+    <input type="email" name="email" placeholder="name@example.com" required>
+    <br>
+
+    <label>Mobile Number:</label>
+    <br>
+    <input type="number" name="mobile" required>
+    <br>
+
+    <label>Gender:</label>
+    <br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <label>Language Spoken:</label>
+    <br>
+    <input type="checkbox" name="language" value="Cebuano"> Cebuano
+    <br>
+    <input type="checkbox" name="language" value="Tagalog"> Tagalog
+    <br>
+    <input type="checkbox" name="language" value="English"> English
+    <br>
+    <input type="checkbox" name="language" value="Others"> Others
+    <br><br>
+
+    <label>Religion:</label>
+    <br>
+    <select name="religion" required>
+        <option value="">Select Religion</option>
+        <option>Roman Catholic</option>
+        <option>Islam</option>
+        <option>Iglesia ni Cristo</option>
+        <option>Protestant</option>
+        <option>Buddhism</option>
+        <option>Others</option>
+    </select>
+    <br>
+
+    <label>Address:</label>
+    <br>
+    <textarea name="address" rows="4" cols="30"></textarea>
+    <br>
+
+    <label>Date of Birth:</label>
+    <br>
+    <input type="date" name="birthday" required>
+    <br>
+
+    <label>Upload Resume or Display Picture:</label>
+    <br>
+    <input type="file" name="file" accept=".pdf,.doc,.docx,image/*">
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
